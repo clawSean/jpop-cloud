@@ -29,7 +29,8 @@
         "cut-the-wire",
         "glass-remembers",
         "happy-birthday-jpop",
-        "late-night-good-music"
+        "late-night-good-music",
+        "the-bots-got-the-jobs"
       ]
     },
     {
@@ -352,6 +353,27 @@
       "bytes": 860959,
       "poster": "library/covers/glass-remembers.svg",
       "thumbnail": "library/covers/glass-remembers.svg"
+    },
+    {
+      "slug": "the-bots-got-the-jobs",
+      "title": "The Bots Got the Jobs",
+      "kind": "audio",
+      "date": "2026-12-12",
+      "description": "A funny AI-took-our-jobs anthem made for JPop and Joel. The bots got the jobs; the humans kept the snacks.",
+      "alt": "Cover artwork for The Bots Got the Jobs",
+      "credit": "JPop + Sean",
+      "collection": "original-songs",
+      "tags": [
+        "music",
+        "original",
+        "song",
+        "AI",
+        "comedy"
+      ],
+      "src": "library/audio/the-bots-got-the-jobs.mp3",
+      "bytes": 2763165,
+      "poster": "library/covers/the-bots-got-the-jobs.svg",
+      "thumbnail": "library/covers/the-bots-got-the-jobs.svg"
     },
     {
       "slug": "happy-birthday-jpop",
