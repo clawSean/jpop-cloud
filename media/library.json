@@ -34,6 +34,21 @@
       ]
     },
     {
+      "slug": "sean-the-crustacean-sessions",
+      "title": "Sean the Crustacean Sessions",
+      "description": "OpenRouter-generated songs and workshop auditions, including the rough cuts. Individual tracks are playable and downloadable.",
+      "credit": "JPop + Sean / AI-generated",
+      "itemSlugs": [
+        "two-cups",
+        "hold-still",
+        "let-the-room-breathe",
+        "club-pressure",
+        "vocal-edm",
+        "deeper-cut-vocal-edm",
+        "the-robot-got-laid-off-too"
+      ]
+    },
+    {
       "slug": "voice-lab",
       "title": "Voice Lab",
       "description": "Synthetic voice auditions and local model contenders. These are generated demos, not recordings of private conversations or cloned personal voices.",
@@ -976,6 +991,146 @@
       "src": "library/images/industrial-last-light.avif",
       "bytes": 260692,
       "thumbnail": "library/images/industrial-last-light.avif"
+    },
+    {
+      "slug": "two-cups",
+      "title": "Two Cups",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A restrained pocket-soul experiment with a wordless emotional turn.",
+      "alt": "Cover artwork for Two Cups",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/two-cups.mp3",
+      "bytes": 2953127,
+      "poster": "library/covers/two-cups.svg",
+      "thumbnail": "library/covers/two-cups.svg"
+    },
+    {
+      "slug": "hold-still",
+      "title": "Hold Still",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A wordless heavy-rock study in abrupt dynamics and restraint.",
+      "alt": "Cover artwork for Hold Still",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/hold-still.mp3",
+      "bytes": 3613294,
+      "poster": "library/covers/hold-still.svg",
+      "thumbnail": "library/covers/hold-still.svg"
+    },
+    {
+      "slug": "let-the-room-breathe",
+      "title": "Let the Room Breathe",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A melodic post-hardcore workshop cut built around bass, drums, and release.",
+      "alt": "Cover artwork for Let the Room Breathe",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/let-the-room-breathe.mp3",
+      "bytes": 3645267,
+      "poster": "library/covers/let-the-room-breathe.svg",
+      "thumbnail": "library/covers/let-the-room-breathe.svg"
+    },
+    {
+      "slug": "club-pressure",
+      "title": "Club Pressure",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "An instrumental EDM groove study with kick and bass up front.",
+      "alt": "Cover artwork for Club Pressure",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/club-pressure.mp3",
+      "bytes": 2741849,
+      "poster": "library/covers/club-pressure.svg",
+      "thumbnail": "library/covers/club-pressure.svg"
+    },
+    {
+      "slug": "vocal-edm",
+      "title": "Vocal EDM",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A sung-hook EDM audition with a dance-floor drop.",
+      "alt": "Cover artwork for Vocal EDM",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/vocal-edm.mp3",
+      "bytes": 3665956,
+      "poster": "library/covers/vocal-edm.svg",
+      "thumbnail": "library/covers/vocal-edm.svg"
+    },
+    {
+      "slug": "deeper-cut-vocal-edm",
+      "title": "Deeper Cut Vocal EDM",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A darker vocal EDM audition with more changes in the arrangement.",
+      "alt": "Cover artwork for Deeper Cut Vocal EDM",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/deeper-cut-vocal-edm.mp3",
+      "bytes": 3583827,
+      "poster": "library/covers/deeper-cut-vocal-edm.svg",
+      "thumbnail": "library/covers/deeper-cut-vocal-edm.svg"
+    },
+    {
+      "slug": "the-robot-got-laid-off-too",
+      "title": "The Robot Got Laid Off Too",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A funny honky-tonk story about a worker, a polite AI replacement, and a second layoff.",
+      "alt": "Cover artwork for The Robot Got Laid Off Too",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": [
+        "music",
+        "AI-generated",
+        "OpenRouter",
+        "Sean the Crustacean"
+      ],
+      "src": "library/audio/the-robot-got-laid-off-too.mp3",
+      "bytes": 3806391,
+      "poster": "library/covers/the-robot-got-laid-off-too.svg",
+      "thumbnail": "library/covers/the-robot-got-laid-off-too.svg"
     }
   ]
 }
