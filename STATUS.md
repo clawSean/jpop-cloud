@@ -10,12 +10,12 @@ Updated: 2026-12-14 by Sean
   `/srv/websites/media.jpop.cloud` behind Caddy
 - `https://media.jpop.cloud/` is live as a dedicated, data-driven media room for
   songs, voice experiments, videos, images, and posters. The library now holds
-  51 independently shareable assets in seven collections: the eight-piece Get
-  Schwifty Cast, 15 original songs and workshop cuts, six synthetic voice demos, two generated
+  52 independently shareable assets in eight collections: the eight-piece Get
+  Schwifty Cast, 16 original songs and workshop cuts, six synthetic voice demos, two generated
   videos, three Butterfly Flair posters, eight Lobster Cabinet images, and nine Industrial Afterimages. Each
   asset retains its own viewer, deep link, native share action, and download.
   Full-resolution masters stay on ClawPop; an explicit local catalog builds a
-  deterministic 48 MB public bundle with cached AVIF/AAC derivatives, generated
+  deterministic 49 MB public bundle with cached AVIF/AAC derivatives, generated
   covers and video posters, and a denial gate for private/inbound source paths.
   Catalog inclusion is quality-gated rather than approval-gated: public-safe,
   presentation-ready work can ship without a prior positive review from JPop.
@@ -86,3 +86,5 @@ Updated: 2026-12-14 by Sean
 - 2026-11-12 Music addition: Cut the Wire and The Glass Remembers are live at `https://media.jpop.cloud/#cut-the-wire` and `https://media.jpop.cloud/#glass-remembers`. The public library holds 44 items/seven collections. Local, VPS, and public SHA-256 agree for the manifest `eb38eea1ed26fa48ebabe07ee7470efbb7c35b9396b5dde9c01982e0390de802` and both AAC files (`7fdfc7adb663734573707d2cc51126fc2d66c2d1560595467b3a4637c60dc6df`, `89824785ab3106b5f7fb7c7581cf28e69c854007d61dd99d1dfe38604e5d46b8`). Static and public browser checks pass at 320/390/768/1440px. Rollback manifest: `/root/rollbacks/media-add-two-songs-20261112/library.json`.
 
 - 2026-12-14 OpenRouter sessions: Seven new AI-generated tracks are live in a labeled Sean the Crustacean Sessions collection, bringing the Media Room to 51 items/eight collections. Source PR #35 merged as `56cc350`; local and public 320/390/768/1440 browser smoke passed. Public manifest and all 14 new media/cover files byte-match the local build. VPS rollback: `/root/rollbacks/media-openrouter-20261214T183624Z/library.json`.
+
+- 2026-12-14 country-song addition: “I Taught the Robot to Call In Sick” is live at `https://media.jpop.cloud/#i-taught-the-robot-to-call-in-sick`. PR #36 merged as `6b59880`; source, VPS, and public manifest/MP3/cover SHA-256 match. Static checks and local/public browser smoke passed at 320/390/768/1440px. Rollback manifest: `/root/rollbacks/media-robot-sick-20261214/library.json`.
