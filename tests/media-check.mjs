@@ -29,7 +29,7 @@ assert.match(html, /data-dialog-share/, "every asset has an explicit share actio
 
 assert.equal(library.version, 3, "local-source publishing schema version is explicit");
 assert.ok(Array.isArray(library.collections) && library.collections.length === 8, "library has eight real collections");
-assert.ok(Array.isArray(library.items) && library.items.length === 51, "curated library has 51 atomic assets");
+assert.ok(Array.isArray(library.items) && library.items.length === 52, "curated library has 52 atomic assets");
 assert.equal(new Set(library.items.map((item) => item.slug)).size, library.items.length, "media slugs are unique");
 assert.doesNotMatch(JSON.stringify(library), /get-schwifty-og|jpop-workshop-og/, "composite promo banners are not library items");
 assert.doesNotMatch(JSON.stringify(library), /\/Users\/Sean|\.openclaw|"source"/u, "public manifest contains no local paths or source metadata");
@@ -37,6 +37,7 @@ assert.match(publisher, /forbiddenSegments/u, "publisher has an explicit private
 assert.match(publisher, /\/usr\/bin\/afconvert/u, "publisher creates deterministic compact listening derivatives");
 assert.match(publisher, /formatOptions", "72"/u, "publisher creates compact image derivatives");
 const itemSlugs = new Set(library.items.map((item) => item.slug));
+assert.ok(itemSlugs.has("i-taught-the-robot-to-call-in-sick"), "new country song is published");
 for (const collection of library.collections) {
   assert.equal(typeof collection.slug, "string", "collection has a slug");
   assert.equal(typeof collection.title, "string", "collection has a title");
@@ -55,7 +56,7 @@ for (const item of library.items) {
   assert.equal(Number.isInteger(item.bytes) && item.bytes > 0, true, `${item.slug} records public byte size`);
   assert.ok(library.collections.some((collection) => collection.slug === item.collection), `${item.slug} belongs to a real collection`);
 }
-assert.equal(library.items.filter((item) => item.kind === "audio").length, 21, "library publishes music and voice audio");
+assert.equal(library.items.filter((item) => item.kind === "audio").length, 22, "library publishes music and voice audio");
 assert.equal(library.items.filter((item) => item.kind === "video").length, 2, "library publishes generated video");
 assert.equal(library.items.filter((item) => item.kind === "poster").length, 3, "library publishes poster studies");
 
