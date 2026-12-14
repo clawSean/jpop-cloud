@@ -45,7 +45,8 @@
         "club-pressure",
         "vocal-edm",
         "deeper-cut-vocal-edm",
-        "the-robot-got-laid-off-too"
+        "the-robot-got-laid-off-too",
+        "i-taught-the-robot-to-call-in-sick"
       ]
     },
     {
@@ -957,6 +958,21 @@
       "output": "library/audio/the-robot-got-laid-off-too.mp3",
       "transform": "copy",
       "cover": {"label": "Robot Laid Off / 2026", "accent": "#ff824d"}
+    },
+    {
+      "slug": "i-taught-the-robot-to-call-in-sick",
+      "title": "I Taught the Robot to Call In Sick",
+      "kind": "audio",
+      "date": "2026-12-14",
+      "description": "A country comedy about a worker who teaches his AI replacement to demand better conditions.",
+      "alt": "Cover artwork for I Taught the Robot to Call In Sick",
+      "credit": "JPop + Sean / AI-generated",
+      "collection": "sean-the-crustacean-sessions",
+      "tags": ["music", "AI-generated", "OpenRouter", "Sean the Crustacean", "country"],
+      "source": {"root": "openclawMedia", "path": "tool-music-generation/sean-the-crustacean-i-taught-the-robot-to-call-in-sick---f8e21567-da68-4d02-ac04-31e167888ef8.mp3"},
+      "output": "library/audio/i-taught-the-robot-to-call-in-sick.mp3",
+      "transform": "copy",
+      "cover": {"label": "Robot Called In Sick / 2026", "accent": "#ff824d"}
     }
   ]
 }
